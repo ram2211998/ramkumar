@@ -1,5 +1,9 @@
-👨‍💼 Ram Kumar
-SaaS Architect | FinTech Systems Engineer | Enterprise Automation Developer
+# 👨‍💼 Ram Kumar  
+### SaaS Architect | FinTech Systems Engineer | Enterprise Automation Developer  
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ram2211998&show_icons=true&theme=dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ram2211998&layout=compact&theme=dark)
+
 I architect and develop secure, scalable, production-grade systems for FinTech, SaaS platforms, automation-driven businesses, and enterprise clients.
 My work focuses on backend architecture, financial systems, automation engines, and secure deployment infrastructures.
 
